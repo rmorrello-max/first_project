@@ -1,0 +1,2 @@
+streamlitopenaipandasnumpymatplotlibscikit-learnstatsmodelsscipyseaborn
+plotly
